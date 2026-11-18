@@ -4,14 +4,14 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage --coverage.reporter=text --coverage.reporter=lcov",
     "api": "json-server --watch server/db.json --port 3002",
-    "start": "concurrently \"npm run api\" \"npm run dev\"",
+    "start": "node init && concurrently \"npm run api\" \"npm run dev\"",
     "lint": "eslint ."
   },
   "dependencies": {

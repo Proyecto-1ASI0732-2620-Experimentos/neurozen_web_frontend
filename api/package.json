@@ -4,8 +4,8 @@
   "description": "NeuroZen Fake API for production deployment",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js"
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server.js"
   },
   "dependencies": {
     "firebase-functions": "^4.5.0",
